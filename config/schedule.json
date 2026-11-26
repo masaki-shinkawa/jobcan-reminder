@@ -1,0 +1,9 @@
+{
+  "slots": [
+    {"time": "09:55", "action": "clock_in"},
+    {"time": "10:05", "action": "clock_in"},
+    {"time": "16:55", "action": "clock_out"},
+    {"time": "17:05", "action": "clock_out"}
+  ],
+  "days_off": []
+}

@@ -1,0 +1,22 @@
+services:
+  reminder:
+    build: .
+    restart: unless-stopped
+    init: true
+    env_file: .env
+    # Linux host networking keeps original client IPs and avoids published-port NAT.
+    network_mode: host
+    command: ["uvicorn", "jobcan_reminder.app:create_app", "--factory", "--host", "${LAN_BIND_IP:?set LAN_BIND_IP in .env}", "--port", "8080", "--workers", "1", "--no-proxy-headers", "--no-access-log"]
+    volumes:
+      - state:/app/data
+      - ./config:/app/config:ro
+      - ./secrets:/app/secrets:ro
+    security_opt:
+      - no-new-privileges:true
+    cap_drop: [ALL]
+    read_only: true
+    tmpfs:
+      - /tmp:size=512m,mode=1777
+    shm_size: 256m
+volumes:
+  state:

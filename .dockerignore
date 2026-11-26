@@ -1,0 +1,9 @@
+.git
+.env
+.venv
+data
+secrets
+config
+tests
+clients
+__pycache__

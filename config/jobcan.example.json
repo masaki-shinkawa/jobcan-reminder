@@ -1,0 +1,26 @@
+{
+  "_note": "Replace every REPLACE value with selectors/text verified on your own Jobcan page. Login submit must only log in. ready_selector must identify the authenticated page.",
+  "login_url": "https://id.jobcan.jp/users/sign_in",
+  "status_url": "REPLACE_WITH_ATTENDANCE_PAGE_URL",
+  "login_fields": [
+    {"selector": "REPLACE_WITH_EMAIL_SELECTOR", "env": "JOBCAN_EMAIL"},
+    {"selector": "REPLACE_WITH_PASSWORD_SELECTOR", "env": "JOBCAN_PASSWORD"}
+  ],
+  "login_submit": "REPLACE_WITH_LOGIN_BUTTON_SELECTOR",
+  "ready_selector": "REPLACE_WITH_AUTHENTICATED_PAGE_SELECTOR",
+  "date_selector": "REPLACE_WITH_TODAYS_DATE_SELECTOR",
+  "date_format": "%Y/%m/%d",
+  "state_selector": "REPLACE_WITH_CURRENT_STATE_SELECTOR",
+  "day_type_selector": "REPLACE_WITH_TODAYS_WORKDAY_OR_LEAVE_SELECTOR",
+  "day_type_text": {
+    "workday": "REPLACE_WITH_EXACT_WORKDAY_TEXT",
+    "day_off": "REPLACE_WITH_EXACT_DAY_OFF_TEXT",
+    "leave": "REPLACE_WITH_EXACT_FULL_DAY_LEAVE_TEXT"
+  },
+  "state_text": {
+    "not_started": "REPLACE_WITH_EXACT_NOT_STARTED_TEXT",
+    "working": "REPLACE_WITH_EXACT_WORKING_TEXT",
+    "finished": "REPLACE_WITH_EXACT_FINISHED_TEXT",
+    "leave": "REPLACE_WITH_EXACT_FULL_DAY_LEAVE_TEXT"
+  }
+}

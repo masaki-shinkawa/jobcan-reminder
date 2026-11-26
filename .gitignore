@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+data/
+secrets/*
+!secrets/.gitkeep
+config/jobcan.json
+clients/android/app/google-services.json
+clients/android/local.properties
+clients/android/.gradle/
+clients/android/**/build/

@@ -1,0 +1,5 @@
+fastapi==0.141.1
+uvicorn==0.52.1
+jpholiday==1.0.3
+playwright==1.62.0
+firebase-admin==7.1.0
